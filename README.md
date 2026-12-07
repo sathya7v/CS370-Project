@@ -27,6 +27,8 @@ Order used: dataset papers first (2308.12952, 2310.08864, 2403.12945), then the 
 
 ### Check
 
+'''bash
 uv run okf-validate kdb
 uv run okf-ground kdb
 uv run python peek.py   # row counts and sample rows from the lake
+'''
