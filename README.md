@@ -30,16 +30,17 @@ Order used: dataset papers first (2308.12952, 2310.08864, 2403.12945), then the 
 '''bash
 uv run okf-validate kdb
 uv run okf-ground kdb
-
+uv run python peek.py   # row counts and sample rows from the lake
+'''
 
 ### Files for kdb Papers
 
-As the files were too large, please view them them in this GDrive folder
+As the files were too large, please view them in this GDrive folder
 
 https://drive.google.com/drive/folders/15oHsRzOrkPULp1Sy9yD4eCQohJCqCCmI 
 
-Addtionally documents and files are also found in this folder
+Additional documents and files are also found in this folder
 
 https://drive.google.com/drive/folders/1GqD0dsewc6a0XyaQR2sAt0HlXRXVmFyr
-uv run python peek.py   # row counts and sample rows from the lake
-'''
+
+
