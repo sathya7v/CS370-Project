@@ -503,12 +503,16 @@ def ingest(ctx: Context, pdf: Path, agent: Agent[Chunk, ChunkFacts], context: in
         facts, results, trained = saved.facts, saved.results, saved.trained_on
         log.info("Replaying %s from %s (no model calls)", paper.arxiv_id, saved_json)
     else:
-        for start in range(0, len(texts), pages_per_chunk):
-            pages = list(range(start + 1, min(start + pages_per_chunk, len(texts)) + 1))
-            for out in run(pages):
-                facts += out.facts
-                results += out.results
-                trained += out.trained_on
+        try:
+            for start in range(0, len(texts), pages_per_chunk):
+                pages = list(range(start + 1, min(start + pages_per_chunk, len(texts)) + 1))
+                for out in run(pages):
+                    facts += out.facts
+                    results += out.results
+                    trained += out.trained_on
+        except KeyboardInterrupt:
+                log.warning("Interrupted: writing what was extracted so far (%d facts, %d results, %d trained_on)",
+                len(facts), len(results), len(trained))
         if facts or results or trained:
             saved_json.parent.mkdir(parents=True, exist_ok=True)
             saved_json.write_text(
