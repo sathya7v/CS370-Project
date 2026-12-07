@@ -1,0 +1,404 @@
+{
+  "models|https://data.aegean.ai/vla/team-7/models/diffusion-policy-bb69679e": [
+    {
+      "bbox": [
+        51.02,
+        629.06,
+        544.26,
+        650.48
+      ],
+      "page": 1,
+      "quote": "This paper introduces Diffusion Policy, a new way of generating robot behavior by representing a robot\u2019s visuomotor policy as a conditional denoising diffusion process.",
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "bbox": [
+        303.62,
+        136.81,
+        544.25,
+        194.59
+      ],
+      "page": 3,
+      "quote": "In this work, we examine two common network architecture types, convolutional neural networks (CNNs) Ronneberger et al. (2015) and Transformers Vaswani et al. (2017), and compare their performance and training characteristics.",
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "bbox": [
+        51.02,
+        663.99,
+        282.3,
+        682.97
+      ],
+      "page": 5,
+      "quote": "DiffusionPolicy learns both modes and commits to only one mode within each rollout.",
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "bbox": [
+        303.62,
+        714.72,
+        544.25,
+        748.6
+      ],
+      "page": 9,
+      "quote": "Diffusion Policy predicts robot commands at 10Hz and these commands then linearly interpolated to 125Hz for robot execution.",
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "bbox": [
+        51.02,
+        232.73,
+        291.66,
+        266.61
+      ],
+      "page": 11,
+      "quote": "Diffusion policy achieves close-to-human performance on both tasks, with coverage 0.74 vs 0.79 on pouring and 0.77 vs 0.79 on spreading.",
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "bbox": [
+        51.02,
+        774.5,
+        115.24,
+        817.01
+      ],
+      "page": 13,
+      "quote": "DiffusionPolicy Du et al.",
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "bbox": [
+        51.02,
+        649.27,
+        291.66,
+        671.18
+      ],
+      "page": 16,
+      "quote": "Properly normalizing action data is critical to achieve best performance for Diffusion Policy.",
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "bbox": [
+        51.02,
+        100.94,
+        471.02,
+        817.01
+      ],
+      "page": 17,
+      "quote": "DiffusionPolicy",
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "bbox": [
+        303.61,
+        304.31,
+        524.21,
+        331.41
+      ],
+      "page": 6,
+      "quote": "5.1 Simulation Environments and datasets Robomimic Mandlekar et al.",
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "bbox": [
+        51.02,
+        181.92,
+        291.66,
+        203.84
+      ],
+      "page": 17,
+      "quote": "136 demonstrations are collected and used for training.",
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "bbox": [
+        303.62,
+        226.13,
+        544.26,
+        248.04
+      ],
+      "page": 17,
+      "quote": "50 demonstrations are collected, and 90% are used for training for each task.",
+      "sha256": "b65c474b696a4802d8f1457d86b637ce2c5521412570d3aa928cd54563babc8f"
+    },
+    {
+      "bbox": [
+        311.97,
+        341.33,
+        563.03,
+        387.16
+      ],
+      "page": 7,
+      "quote": "To this end, we use diffusion policies [7, 16, 21, 38, 54], which leverage denoising diffusion models for action prediction and have recently demonstrated strong performance across a range of applications.",
+      "sha256": "9e40a9c934ce78ea315d2c05593d60f9e18edf6dcd3785cd66439518965c3b07"
+    },
+    {
+      "bbox": [
+        48.96,
+        413.03,
+        300.01,
+        434.95
+      ],
+      "page": 18,
+      "quote": "We build our diffusion policy [7] training pipeline on the Robomimic codebase [37]",
+      "sha256": "9e40a9c934ce78ea315d2c05593d60f9e18edf6dcd3785cd66439518965c3b07"
+    },
+    {
+      "bbox": [
+        311.62,
+        102.22,
+        563.04,
+        124.14
+      ],
+      "page": 7,
+      "quote": "we simply mix training batches at a 50/50 ratio between the small in-domain dataset and the complete DROID dataset",
+      "sha256": "9e40a9c934ce78ea315d2c05593d60f9e18edf6dcd3785cd66439518965c3b07"
+    },
+    {
+      "bbox": [
+        68.98,
+        279.86,
+        300.02,
+        313.73
+      ],
+      "page": 8,
+      "quote": "mixes batches 50/50 between in-domain demonstrations and trajectories from the Open X-Embodiment dataset [39] (OXE)",
+      "sha256": "9e40a9c934ce78ea315d2c05593d60f9e18edf6dcd3785cd66439518965c3b07"
+    },
+    {
+      "bbox": [
+        332.0,
+        150.05,
+        563.03,
+        183.99
+      ],
+      "page": 18,
+      "quote": "DROID (Ours): Trains a diffusion policy, but mixes batches 50/50 between in-domain demonstrations and DROID trajectories.",
+      "sha256": "9e40a9c934ce78ea315d2c05593d60f9e18edf6dcd3785cd66439518965c3b07"
+    },
+    {
+      "bbox": [
+        106.67,
+        192.07,
+        504.0,
+        225.94
+      ],
+      "page": 31,
+      "quote": "We find that Diffusion Policy demonstrates strong performance on the single-instruction Franka-Tabletop tasks (e.g., \u201cPutCarrotinBowl\u201d and \u201cPourCorninPot\u201d), outperforming other methods.",
+      "sha256": "353c37df34458f12f969b14dfd8b77175b727b9cddea7bb891759beddeefe1be"
+    },
+    {
+      "bbox": [
+        311.98,
+        175.17,
+        563.04,
+        197.09
+      ],
+      "page": 3,
+      "quote": "We compare our approach with the Diffusion Policy [3].",
+      "sha256": "57a8d723e8ec76f8c6fee0e74944b8f7308b87cabe6bd327050ae9ebb4a9753f"
+    },
+    {
+      "bbox": [
+        311.98,
+        434.66,
+        563.04,
+        480.48
+      ],
+      "page": 5,
+      "quote": "As shown in Table III, while the Diffusion Policy excels in the PlaceTennisBag task, our TinyVLA-H model achieved an average success rate of 44.5%, surpassing the Diffusion Policy\u2019s 38.2%.",
+      "sha256": "57a8d723e8ec76f8c6fee0e74944b8f7308b87cabe6bd327050ae9ebb4a9753f"
+    }
+  ],
+  "models|https://data.aegean.ai/vla/team-7/models/openvla-oft-f99b2d7f": [
+    {
+      "bbox": [
+        48.96,
+        393.41,
+        300.02,
+        452.19
+      ],
+      "page": 1,
+      "quote": "We propose OpenVLA-OFT, an instantiation of this recipe, which sets a new state of the art on the LIBERO simulation benchmark, significantly boosting OpenVLA\u2019s average success rate across four task suites from 76.5% to 97.1% while increasing action generation throughput by 26\u00d7.",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        65.89,
+        454.96,
+        256.48,
+        462.93
+      ],
+      "page": 2,
+      "quote": "1: OpenVLA-OFT+ on the bimanual ALOHA robot.",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        104.74,
+        365.39,
+        303.55,
+        542.04
+      ],
+      "page": 6,
+      "quote": "OpenVLA-OFT(OpenVLA(fine-tuned)+PD&AC,Cont-L1)",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        48.96,
+        230.72,
+        300.02,
+        264.59
+      ],
+      "page": 7,
+      "quote": "We denote policies fine-tuned from the OpenVLA base model using our OFT recipe as OpenVLA-OFT.",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        311.97,
+        311.92,
+        563.03,
+        345.79
+      ],
+      "page": 7,
+      "quote": "We denote the OpenVLA policy instantiated through this augmented fine-tuning recipe as OpenVLA-OFT+.",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        48.96,
+        290.94,
+        300.02,
+        324.82
+      ],
+      "page": 8,
+      "quote": "We fine-tune OpenVLA using OFT+ on each task independently for 50-150K gradient steps (total batch size 32 with 8 A100/H100-80GB GPUs) with action chunk size K = 25.",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        48.96,
+        604.48,
+        300.02,
+        621.42
+      ],
+      "page": 9,
+      "quote": "OpenVLA-OFT+ shows the strongest language grounding, though removing FiLM[37] reduces success to chance level.",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        58.92,
+        513.01,
+        249.5,
+        522.97
+      ],
+      "page": 14,
+      "quote": "OpenVLA-OFT architecture modifications.",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        68.89,
+        307.44,
+        300.02,
+        353.27
+      ],
+      "page": 14,
+      "quote": "(for OpenVLA-OFT+) adds FiLM [37] modules that use the average task language embedding to modulate visual features in both SigLIP and DINOv2 vision transformers (see Appendix C for details)",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        58.92,
+        292.28,
+        267.21,
+        302.25
+      ],
+      "page": 15,
+      "quote": "OpenVLA-OFT+ training details for ALOHA.",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        48.96,
+        231.28,
+        300.02,
+        265.16
+      ],
+      "page": 16,
+      "quote": "In this section, we assess whether our method scales to larger fine-tuning datasets by training one OpenVLA-OFT policy on all four task suites combined.",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        48.96,
+        672.24,
+        563.03,
+        689.18
+      ],
+      "page": 17,
+      "quote": "We specify the hyperparameters for the full OpenVLA-OFT approach which includes parallel decoding, action chunking, continuous actions with L1 regression, and additional inputs (wrist camera and robot state).",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        48.96,
+        333.02,
+        563.04,
+        349.95
+      ],
+      "page": 17,
+      "quote": "We specify the hyperparameters for the full OpenVLA-OFT+ approach which includes parallel decoding, action chunking, continuous actions with L1 regression, additional inputs (two wrist camera images and robot state), and FiLM.",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        48.96,
+        437.98,
+        563.03,
+        454.92
+      ],
+      "page": 24,
+      "quote": "OpenVLA-OFT surpasses OpenVLA in average task performance and even demonstrates effective language following without FiLM.",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        272.12,
+        186.38,
+        462.01,
+        550.71
+      ],
+      "page": 6,
+      "quote": "91.1",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    },
+    {
+      "bbox": [
+        311.97,
+        341.33,
+        563.03,
+        363.24
+      ],
+      "page": 16,
+      "quote": "Specifically, we train OpenVLA-OFT (without FiLM) on the BridgeData V2 dataset [52]",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    }
+  ],
+  "results|https://data.aegean.ai/vla/team-7/results/openvla-oft-https-kdb-aegean-ai-robotics-tasks-manipulation--f6ccdcb6": [
+    {
+      "bbox": [
+        272.12,
+        186.38,
+        462.01,
+        550.71
+      ],
+      "page": 6,
+      "quote": "91.1",
+      "sha256": "b860aa1206b6cfb0ce8be177f961379dd6a133d52cc74ac346636e0f4952a596"
+    }
+  ]
+}
